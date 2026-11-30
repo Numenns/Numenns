@@ -28,3 +28,20 @@
 </div>
 
 ## Featured Projects
+<div align="center">
+  <h3>
+    <img src="https://skills.syvixor.com/api/icons?i=aseprite" width="32" alt="Aseprite icon" />
+    Aseprite
+  </h3>
+  <img src="Media/fuego.png" alt="Pixel art Heatblast from ben 10 " width="500" />
+</div>
+
+<div align="center">
+  <h3>
+    <img src="https://skills.syvixor.com/api/icons?i=aseprite" width="32" alt="Aseprite icon" />
+    Aseprite
+  </h3>
+  <img src="Media/fuego.png" alt="Pixel art Heatblast from ben 10 " width="500" />
+</div>
+
+
