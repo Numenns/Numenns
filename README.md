@@ -38,10 +38,13 @@
 
 <div align="center">
   <h3>
-    <img src="https://skills.syvixor.com/api/icons?i=aseprite" width="32" alt="Aseprite icon" />
-    Aseprite
+    <img src="https://skillicons.dev/icons?i=blender" width="32" alt="Blender icon" />
+    Blender
   </h3>
-  <img src="Media/fuego.png" alt="Pixel art Heatblast from ben 10 " width="500" />
+  <img src="Media/Ampharos_StarNight.png" alt="Ampharos under a starry sky" width="600" />
+  <br /><br />
+  <img src="Media/carinvora_lateral.jpeg" alt="Carnivorous plant pvz side view" height="300" />
+  <img src="Media/carinvora_detras.jpeg" alt="Carnivorous plant pvz rear view" height="300" />
+  <img src="Media/carinvora_frente.jpeg" alt="Carnivorous plant PVZ front view" height="300" />
 </div>
-
 
